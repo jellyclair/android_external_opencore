@@ -28,6 +28,7 @@ LOCAL_C_INCLUDES := $(PV_INCLUDES) \
 	external/icu4c/common \
 	external/tremor/Tremor \
 	libs/drm/mobile1/include \
+	external/flac/include \
 	$(call include-path-for, graphics corecg)
 
 LOCAL_SHARED_LIBRARIES := libmedia libvorbisidec libicuuc
